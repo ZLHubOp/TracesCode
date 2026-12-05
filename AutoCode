@@ -1,0 +1,2 @@
+script_key = "SCRIPT KEY-8373873837373"
+loadstring(game:HttpGet("https://api.luarmor.us/files/v4/loaders/IFx8qE9b.lua"))()
